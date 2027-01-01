@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   loop:
-    uses: Everesto-Inc/loop/.github/workflows/pipeline.yml@4d70c4efcdad7bd522d60fe13d6c324a83fe0936 # v1.1.2
+    uses: Everesto-Inc/loop/.github/workflows/pipeline.yml@ca1bb3ae15c896b0dfd8fd53f808eb8ee8f49390 # v1.2.0
     with:
       stack: python
       runner: ubuntu-24.04-arm        # public repo → free native ARM runner (no QEMU emulation)
